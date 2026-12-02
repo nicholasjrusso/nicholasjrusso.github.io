@@ -12,6 +12,8 @@ author_profile: true
 
 **2026**
 
+[17] Hockridge, E.G., B.H. Youd, V. Deblauwe, **N.J. Russo**, C.B.S.V. Loubassou, A.B.M. Ntoyo, C.-Y. Su, J.K. O'Donnell, S.Y. Ngouma, G.E.M. Gibbon, and A.B. Davies. 2026. Biotic facilitation drives rainforest expansion in a Congo Basin rainforest-savanna mosaic. _Nature_. <a href = "https://www.nature.com/articles/s41586-026-11347-0" target="_blank">[link]</a>
+
 [16] Oliver, R.Y., Hébert, K., Hughey, L.F. ... **N.J. Russo** _et al._ (48th of 55 authors). 2026. A call to integrate animal movement into biodiversity indicators. _Nature Reviews Biodiversity_ 2:467–479. <a href = "https://doi.org/10.1038/s44358-026-00173-x" target="_blank">[link]</a>
 
 [15] **Russo, N.J.**, K. Gahm, M. Zuercher, K. Hernandez, R.V. Blakey, C. Niesner, and E. Abelson. 2026. Monitoring animal movement diversity as a component of biodiversity. _Frontiers in Ecology and the Environment_ 24:e70038. <a href = "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/fee.70038" target="_blank">[link]</a>
