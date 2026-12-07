@@ -12,6 +12,10 @@ author_profile: true
 
 **2026**
 
+[19] Kay, J., S. Bar, E.O. Aikens, M. Becker, F. Cagnacci, J. Cohen, S.W. Forrest, J. Kendall-Bar, M. Lucas, M. Overcast, M.S. Palmer, W. Rogers, **N.J. Russo** et al. (31 authors). MoveBench: A benchmark for global-scale wildlife movement forecasting. _NeurIPS_ <a href = "https://doi.org/10.48550/arXiv.2609.15780">[link]</a>
+
+[18] W. Atakpama, M. Modjinou, B.K. Kokou, Y.-T.S. Ameha, L. Buchbinder, **N.J. Russo**, and K. Batawila. Structural diversity and landscape dynamics of the Goukangoulourou community forest in Togo: Toward a sustainable management strategy. _SustainaTerra_. <a href = "https://sustainaterra.org/articles/0b8611b5-3ee0-4ff7-8324-4df8fd080585/">[link]</a>
+
 [17] Hockridge, E.G., B.H. Youd, V. Deblauwe, **N.J. Russo**, C.B.S.V. Loubassou, A.B.M. Ntoyo, C.-Y. Su, J.K. O'Donnell, S.Y. Ngouma, G.E.M. Gibbon, and A.B. Davies. 2026. Biotic facilitation drives rainforest expansion in a Congo Basin rainforest-savanna mosaic. _Nature_. <a href = "https://www.nature.com/articles/s41586-026-11347-0" target="_blank">[link]</a>
 
 [16] Oliver, R.Y., Hébert, K., Hughey, L.F. ... **N.J. Russo** _et al._ (48th of 55 authors). 2026. A call to integrate animal movement into biodiversity indicators. _Nature Reviews Biodiversity_ 2:467–479. <a href = "https://doi.org/10.1038/s44358-026-00173-x" target="_blank">[link]</a>
